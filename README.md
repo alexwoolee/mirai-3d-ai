@@ -220,6 +220,8 @@ sequenceDiagram
   S-->>C: done
 ```
 
+**The contract in code.** [`src/chat-contract.ts`](src/chat-contract.ts) defines the request and every streamed event as zod schemas, shared by the server and the browser. [`src/errors.ts`](src/errors.ts) holds the domain errors and their HTTP status codes. Both are excerpts from the private codebase.
+
 **Why NDJSON over fetch.** It works with POST and `AbortController`, is typed end to end by a zod discriminated union, and is easy to record as test fixtures.
 
 | Transport | Verdict |
