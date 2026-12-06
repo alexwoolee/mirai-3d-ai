@@ -2,7 +2,7 @@
 
 **A 3D AI companion you visit in the browser.** Mirai stands in an endless, wind-blown field that follows your local sky. You type to her, she reacts before she speaks, and she answers out loud with her own voice, face and body.
 
-![Mirai in the field at golden hour](docs/images/field-golden.webp)
+![Mirai close up in the wind-blown field on a clear day](docs/images/hero-day.webp)
 
 > **About this repository.** Mirai's source code is private. This repository documents the product, its architecture and the engineering behind it. A code walkthrough is available on request.
 
@@ -40,13 +40,17 @@ Every screen is judged against one principle: **an experience, not an app.** The
 There is no signup, tutorial or wall of text before step 2.
 
 ## Screenshots
-| Talk view | Night, following your local clock |
-|---|---|
-| ![Talk view with a spoken reply as a caption](docs/images/talk-reply.webp) | ![The field at night under the moon](docs/images/field-night.webp) |
+The sky, light and colour grade follow your local clock.
 
-| Phone | Loader |
+| Golden hour | Night |
 |---|---|
-| <img src="docs/images/talk-phone.webp" alt="Talk view on a phone" width="260"> | ![The ink loader writing 未来](docs/images/veil.webp) |
+| ![Close up at golden hour](docs/images/close-golden.webp) | ![Close up at night under the moon](docs/images/close-night.webp) |
+
+| The field view | Phone |
+|---|---|
+| ![The wide field view with the 3D title behind her](docs/images/field-wide.webp) | <img src="docs/images/phone.webp" alt="The close view on a phone" width="260"> |
+
+![The ink loader writing 未来](docs/images/veil.webp)
 
 ## Features
 | Feature | What it does | Status |
@@ -290,5 +294,7 @@ Every reply costs money, and the project runs on a hobby budget, so cost control
 
 ## Credits
 Designed and built by **GleamingSeal**. Rendered with three.js and three-vrm.
+
+The character model is **Lapwing by kuji**, used with the creator's permission. Outfit, hair and eye assets belong to their respective creators.
 
 Mirai's source code is private and all rights are reserved. Screenshots are from the development build.
