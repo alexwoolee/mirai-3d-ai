@@ -46,7 +46,7 @@ The sky, light and colour grade follow your local clock.
 |---|---|
 | ![Close up at golden hour](docs/images/close-golden.webp) | ![Close up at night under the moon](docs/images/close-night.webp) |
 
-**Expressions.** Performed with anime timing, on top of a face that never quite rests.
+**Expressions.** Short, readable beats layered on a face that never fully goes still.
 
 <table>
   <tr>
@@ -54,14 +54,14 @@ The sky, light and colour grade follow your local clock.
     <td width="20%"><img src="docs/images/face-happy.webp" alt="Happy"></td>
     <td width="20%"><img src="docs/images/face-surprised.webp" alt="Surprised"></td>
     <td width="20%"><img src="docs/images/face-pout.webp" alt="Pout"></td>
-    <td width="20%"><img src="docs/images/face-sparkle.webp" alt="Sparkle"></td>
+    <td width="20%"><img src="docs/images/face-excited.webp" alt="Excited"></td>
   </tr>
   <tr>
     <td align="center">Smug</td>
     <td align="center">Happy</td>
     <td align="center">Surprised</td>
     <td align="center">Pout</td>
-    <td align="center">Sparkle</td>
+    <td align="center">Excited</td>
   </tr>
 </table>
 
@@ -73,11 +73,11 @@ The sky, light and colour grade follow your local clock.
 | Feature | What it does | Status |
 |---|---|---|
 | Living field | GPU-animated grass and wind, a sky and light that follow your local time, drifting motes, depth of field and bloom | Built |
-| 3D character | A VRM anime avatar with gaze that finds you, natural blinks, breathing and physics-driven hair | Built |
+| 3D character | A VRM avatar whose gaze finds you, natural blinks, breathing and physics-driven hair | Built |
 | Two camera views | A wide field view and a close talk view, framed for both landscape and portrait screens | Built |
 | Adaptive quality | Holds 60 fps by stepping quality down one level at a time, giving up the world before the character | Built |
 | Motion system | Captured human motion retargeted onto her rig, layered (idle, full body, upper-body gestures) with smooth transitions | Built, in review |
-| Living behaviour | A continuous mood drives her gaze, blinks, breath, posture and face; she performs expressive "acts" with anime timing | In progress |
+| Living behaviour | A continuous mood drives her gaze, blinks, breath, posture and face; she plays short expressive beats chosen by that mood | In progress |
 | Live face capture | Drives her face from a webcam (52 ARKit-style shapes) with per-person calibration, for recording performances | In progress (dev tool) |
 | Streamed conversation | Typed message in, spoken reply out, sentence by sentence, with captions that never run ahead of her voice | Pipeline built with test providers; real LLM and voice next |
 | Lip sync | Mouth shapes from the voice provider's character timestamps, blended under the current expression | Planned |
@@ -249,7 +249,7 @@ A character with a face is easy. A character who seems to be *someone* is the ha
 |---|---|
 | Mood | A point in a continuous three-axis space (pleasure, arousal, dominance) with a temperament baseline, slow wander and recovery. Events push it, and the pushes fade at her own pace |
 | Demeanor | One function maps mood to gaze style, blink rate, breath, chin and face, so a mood shows in her whole body, not one expression |
-| Acts | Expressive beats performed with anime timing (a smug look, a sigh, a fluster), chosen by her mood or triggered by events |
+| Acts | Short expressive beats (a teasing look, a sigh, a moment of embarrassment), chosen by her mood or triggered by events |
 | Gaze | Eye-only glances with undershoot and correction, a head that follows attention with weight, and things in the world worth looking at |
 | Motion | Voluntary movement comes from captured human motion, retargeted and styled. Procedural systems handle the in-between: breath, weight shifts, sway |
 | Face | Expression channels with blink, mouth and brow regions. Designed expressions own only the parts of the face they move, so they layer |
