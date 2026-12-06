@@ -46,11 +46,28 @@ The sky, light and colour grade follow your local clock.
 |---|---|
 | ![Close up at golden hour](docs/images/close-golden.webp) | ![Close up at night under the moon](docs/images/close-night.webp) |
 
-| The field view | Phone |
-|---|---|
-| ![The wide field view with the 3D title behind her](docs/images/field-wide.webp) | <img src="docs/images/phone.webp" alt="The close view on a phone" width="260"> |
+**Expressions.** Performed with anime timing, on top of a face that never quite rests.
 
-![The ink loader writing 未来](docs/images/veil.webp)
+<table>
+  <tr>
+    <td width="20%"><img src="docs/images/face-smug.webp" alt="Smug"></td>
+    <td width="20%"><img src="docs/images/face-happy.webp" alt="Happy"></td>
+    <td width="20%"><img src="docs/images/face-surprised.webp" alt="Surprised"></td>
+    <td width="20%"><img src="docs/images/face-pout.webp" alt="Pout"></td>
+    <td width="20%"><img src="docs/images/face-sparkle.webp" alt="Sparkle"></td>
+  </tr>
+  <tr>
+    <td align="center">Smug</td>
+    <td align="center">Happy</td>
+    <td align="center">Surprised</td>
+    <td align="center">Pout</td>
+    <td align="center">Sparkle</td>
+  </tr>
+</table>
+
+**The way in.** 未来 inks in while she loads, behind her silhouette cut out of the paper as a window onto the field. Enter lifts the veil.
+
+![The loader: 未来 inking in beside her silhouette, the field showing through it](docs/images/veil.webp)
 
 ## Features
 | Feature | What it does | Status |
